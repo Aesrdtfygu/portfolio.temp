@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abhishek Mallela - Portfolio</title>
+    <style>
+        /* ==== BASIC RESET ==== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: #f8f8f0; /* Off-white */
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* ==== HEADER ==== */
+        header {
+            background: linear-gradient(45deg, #c8ffb0, #a2d890); /* Lime green gradient */
+            padding: 20px 50px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            color: #2d572c;
+        }
+
+        header nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #2d572c;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        header nav a:hover {
+            color: #1b3b1a;
+        }
+
+        /* ==== HERO SECTION ==== */
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            padding: 50px;
+            background: #eaffea;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        .hero img {
+            max-width: 350px;
+            border-radius: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .hero-text {
+            max-width: 500px;
+        }
+
+        .hero-text h2 {
+            font-size: 2.5rem;
+            color: #2d572c;
+            margin-bottom: 15px;
+        }
+
+        .hero-text p {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #2d572c;
+            color: #fff;
+            padding: 12px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: transform 0.3s, background 0.3s;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+            background: #1b3b1a;
+        }
+
+        /* ==== HIRE ME SECTION ==== */
+        .hire-me {
+            padding: 50px;
+            text-align: center;
+            background: linear-gradient(45deg, #a2d890, #c8ffb0);
+        }
+
+        .hire-me h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: #2d572c;
+        }
+
+        .hire-me button {
+            background: #2d572c;
+            color: white;
+            padding: 14px 30px;
+            font-size: 1rem;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: transform 0.3s, background 0.3s;
+        }
+
+        .hire-me button:hover {
+            transform: scale(1.1);
+            background: #1b3b1a;
+        }
+
+        /* ==== FOOTER ==== */
+        footer {
+            background: #2d572c;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        /* ==== ANIMATIONS ==== */
+        @keyframes fadeIn {
+            from {opacity: 0; transform: translateY(20px);}
+            to {opacity: 1; transform: translateY(0);}
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ==== HEADER ==== -->
+    <header>
+        <h1>Abhishek Mallela</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#hire">Hire Me</a>
+        </nav>
+    </header>
+
+    <!-- ==== HERO ==== -->
+    <section class="hero" id="about">
+        <div class="hero-text">
+            <h2>Hello, I'm Abhishek 👋</h2>
+            <p>I’m a passionate developer creating clean, modern, and functional web experiences with a focus on simplicity and elegance.</p>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+        <img src="https://via.placeholder.com/350" alt="Abhishek's Photo">
+    </section>
+
+    <!-- ==== HIRE ME ==== -->
+    <section class="hire-me" id="hire">
+        <h2>Want to work together?</h2>
+        <button id="hireBtn">Hire Me</button>
+    </section>
+
+    <!-- ==== FOOTER ==== -->
+    <footer>
+        &copy; 2025 Abhishek Mallela | All Rights Reserved
+    </footer>
+
+    <script>
+        // Animation for Hire Me Button
+        const hireBtn = document.getElementById('hireBtn');
+        hireBtn.addEventListener('click', () => {
+            alert("Thanks for your interest! 📩 Please contact me at: abhishek@example.com");
+            hireBtn.style.transform = "scale(1.2)";
+            setTimeout(() => {
+                hireBtn.style.transform = "scale(1)";
+            }, 300);
+        });
+    </script>
+
+</body>
+</html>
